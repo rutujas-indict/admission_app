@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Stud26.####",
+ "creation": "2026-05-11 12:25:00.783659",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "clg_name",
+  "personal_details_section",
+  "admission_id",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "student_name",
+  "column_break_zizn",
+  "category",
+  "gender",
+  "date_of_birth",
+  "blood_group",
+  "photo",
+  "contact_details_section",
+  "mobile_number",
+  "student_email",
+  "column_break_o725",
+  "parent_mobile_number",
+  "parent_email",
+  "course_details_section",
+  "department",
+  "course",
+  "column_break_wpzd",
+  "academic_year",
+  "admission_date",
+  "admission_documents_section",
+  "documents",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "personal_details_section",
+   "fieldtype": "Section Break",
+   "label": "Personal Details"
+  },
+  {
+   "fieldname": "admission_id",
+   "fieldtype": "Data",
+   "label": "Admission ID"
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Student Full Name"
+  },
+  {
+   "default": "Select",
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Select\nMale\nFemale\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "default": "Select",
+   "fieldname": "blood_group",
+   "fieldtype": "Select",
+   "label": "Blood Group",
+   "options": "Select\nA+\nA-\nB+\nB-\nAB+\nAB-\nO+\nO-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "General (Open)\nOBC (Other Backward Classes)\nSC (Scheduled Castes)\nST (Scheduled Tribes)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Phone",
+   "label": "Student Mobile Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "parent_mobile_number",
+   "fieldtype": "Phone",
+   "label": "Parent Mobile Number"
+  },
+  {
+   "fieldname": "column_break_o725",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parent_email",
+   "fieldtype": "Data",
+   "label": "Parent Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "course_details_section",
+   "fieldtype": "Section Break",
+   "label": "Course Details"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department"
+  },
+  {
+   "fieldname": "course",
+   "fieldtype": "Data",
+   "label": "Course"
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Data",
+   "label": "Academic Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wpzd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "documents",
+   "fieldtype": "Table",
+   "label": "Documents",
+   "options": "Admission Documents"
+  },
+  {
+   "fieldname": "admission_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Admission Documents"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_zizn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Admission_Form",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "clg_name",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Collage",
+   "options": "Collage Info"
+  },
+  {
+   "fieldname": "student_email",
+   "fieldtype": "Data",
+   "label": "Student Email",
+   "options": "Email",
+   "reqd": 1,
+   "unique": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "max_attachments": 2,
+ "modified": "2026-05-12 17:39:15.123299",
+ "modified_by": "Administrator",
+ "module": "admission-app",
+ "name": "Admission_Form",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-11 14:37:11.617425",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "document_name",
+  "leaving_certificate",
+  "file",
+  "column_break_tqd5",
+  "aadhar_card",
+  "signature",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "document_name",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Document Name",
+   "options": "10th Result\n12 Result"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Result Upload"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nPending\nCompleted\nRejected"
+  },
+  {
+   "fieldname": "aadhar_card",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Aadhar Card"
+  },
+  {
+   "fieldname": "leaving_certificate",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Leaving Certificate"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Signature"
+  },
+  {
+   "fieldname": "column_break_tqd5",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-05-12 11:31:26.929726",
+ "modified_by": "Administrator",
+ "module": "admission-app",
+ "name": "Admission Documents",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
